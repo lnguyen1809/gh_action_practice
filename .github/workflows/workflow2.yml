@@ -1,0 +1,9 @@
+name: Second Workflow Exercise
+on: issues
+jobs:
+    opened-issue:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Output number of issues
+              run: echo "There are ${{ github.event.issue.number }} issues."
+            
